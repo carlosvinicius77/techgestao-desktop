@@ -1,6 +1,6 @@
 {
   "name": "techgestao-desktop",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "TechGestão Pro — programa para Windows",
   "main": "main.js",
   "author": "TenTech",
@@ -27,9 +27,16 @@
       "icon": "build/icon.png"
     },
     "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true
-    }
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "TechGestão Pro",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "copyright": "TenTech",
+    "artifactName": "TechGestao-Setup-${version}.${ext}"
   },
   "devDependencies": {
     "electron": "^45.5.0",
