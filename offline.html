@@ -1,0 +1,7 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Sem conexão</title>
+<body style="font-family:sans-serif;background:#f5f7fc;display:grid;place-items:center;height:100vh;margin:0;text-align:center">
+<div><h1 style="color:#0757a6">Sem conexão com a internet</h1>
+<p>Confira o cabo ou o wi-fi. O sistema volta sozinho quando a internet voltar.</p>
+<button onclick="history.length>1?history.back():location.href='https://www.techgestaopro.com/login'" style="padding:12px 24px;font-size:16px;border:0;border-radius:8px;background:#0757a6;color:#fff;cursor:pointer">Tentar de novo</button>
+<script>setInterval(()=>fetch('https://www.techgestaopro.com/api/health',{mode:'no-cors'}).then(()=>location.href='https://www.techgestaopro.com/login').catch(()=>{}),5000)</script>
+</div></body></html>
