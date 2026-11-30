@@ -52,9 +52,12 @@ function criarJanela() {
     minWidth: 900,
     minHeight: 600,
     title: "TechGestão Pro",
+    icon: path.join(__dirname, "build", "icon.png"),
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true },
   });
+  // Marca o programa: o sistema reconhece e mostra o menu em barra no topo.
+  janela.webContents.setUserAgent(`${janela.webContents.getUserAgent()} TechGestaoDesktop`);
   Menu.setApplicationMenu(null);
   janela.maximize();
   janela.loadURL(URL_SISTEMA);
