@@ -1,0 +1,31 @@
+LICENÇA DE SOFTWARE PROPRIETÁRIO — TODOS OS DIREITOS RESERVADOS
+
+TechGestão Pro — Programa para Windows e Linux
+Copyright (c) 2026 Carlos Vinicius Santos Viana (CPF ***.183.541-**) — TenTech
+
+Este programa de computador — incluindo o código-fonte, o código compilado,
+a estrutura do banco de dados, as telas, os textos, as imagens próprias, a
+marca e a documentação — é obra protegida pela Lei nº 9.609/1998 (Lei do
+Software) e pela Lei nº 9.610/1998 (Lei de Direitos Autorais), e pertence
+exclusivamente ao titular acima.
+
+É PROIBIDO, sem autorização prévia e por escrito do titular:
+
+  - copiar, reproduzir ou distribuir o código, no todo ou em parte;
+  - modificar, adaptar ou criar obra derivada a partir dele;
+  - vender, alugar, sublicenciar ou disponibilizar a terceiros;
+  - fazer engenharia reversa, descompilar ou desmontar;
+  - usar o código, total ou parcialmente, para criar produto concorrente.
+
+O acesso a este repositório — como colaborador, prestador de serviço,
+parceiro comercial ou qualquer outra condição — NÃO transfere a propriedade
+nem concede licença de uso. Serve apenas para executar o trabalho autorizado
+pelo titular e termina quando o titular decidir.
+
+Os componentes de código aberto de terceiros usados pelo projeto (listados em
+package.json) continuam regidos pelas suas próprias licenças.
+
+A violação sujeita o infrator às sanções civis e penais previstas em lei,
+inclusive as do art. 12 da Lei nº 9.609/1998.
+
+Contato do titular: carlinhos12332100@gmail.com

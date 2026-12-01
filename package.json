@@ -3,12 +3,12 @@
   "version": "0.2.2",
   "description": "TechGestão Pro — programa para Windows",
   "main": "main.js",
-  "author": "TenTech",
+  "author": "Carlos Vinicius Santos Viana (TenTech)",
   "private": true,
   "scripts": {
     "start": "electron .",
     "build:win": "electron-builder --win nsis",
-    "build:linux": "electron-builder --linux AppImage"
+    "build:linux": "electron-builder --linux deb"
   },
   "build": {
     "appId": "com.tentech.techgestao",
@@ -36,11 +36,34 @@
       "deleteAppDataOnUninstall": false
     },
     "copyright": "TenTech",
-    "artifactName": "TechGestao-Setup.${ext}"
+    "artifactName": "TechGestao-Setup.${ext}",
+    "linux": {
+      "target": [
+        "deb"
+      ],
+      "icon": "build/icon.png",
+      "category": "Office",
+      "maintainer": "TenTech <carlinhos12332100@gmail.com>",
+      "synopsis": "TechGestão Pro"
+    },
+    "deb": {
+      "depends": [
+        "libgtk-3-0",
+        "libnotify4",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "xdg-utils",
+        "libatspi2.0-0",
+        "libuuid1",
+        "libsecret-1-0"
+      ]
+    }
   },
   "devDependencies": {
     "electron": "^45.5.0",
     "electron-builder": "^26.18.0",
     "sharp": "^0.35.6"
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE"
 }
